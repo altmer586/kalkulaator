@@ -813,5 +813,5 @@ $('mail').onclick=e=>{if(!okForm()){e.preventDefault();$('f-err').textContent=t(
 render();
 }
 </script>
-<script>(function(){if(window.parent===window)return;var last=0;function send(){var h=Math.ceil(document.documentElement.scrollHeight);if(h!==last){last=h;parent.postMessage({altmerCalcH:h},'*')}}new ResizeObserver(send).observe(document.body);addEventListener('load',send);setInterval(send,1000)})();</script></body>
+<style>.embed header .logo{display:none}.embed header .bar{justify-content:flex-end}</style><script>(function(){if(window.parent===window)return;document.documentElement.classList.add('embed');var last=0;function send(){var h=Math.ceil(document.documentElement.scrollHeight);if(h!==last){last=h;parent.postMessage({altmerCalcH:h},'*')}}new ResizeObserver(send).observe(document.body);addEventListener('load',send);setInterval(send,1000)})();</script></body>
 </html>
